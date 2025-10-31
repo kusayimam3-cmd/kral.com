@@ -1,0 +1,2 @@
+# kral.com
+Kral.com
